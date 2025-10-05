@@ -1,0 +1,121 @@
+# Ignore Visual Studio user-specific files
+
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore build output
+
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Dd]ebug*/
+[Rr]elease*/
+x64/
+x86/
+[Aa][Rr][Mm]*/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]uild/
+ipch/
+
+# Ignore Visual Studio cache and generated files
+
+*.VC.db
+*.VC.VC.opendb
+*.idb
+*.pdb
+*.opendb
+*.cachefile
+
+# Ignore intermediate project files
+
+*.ncb
+*.aps
+*.ilk
+*.exp
+*.iobj
+*.ipdb
+
+# Ignore compiled binaries (executables, DLLs, libraries)
+
+*.exe
+*.dll
+*.lib
+*.tlb
+*.ocx
+*.pch
+
+# Ignore generated logs and databases
+
+*.log
+*.tlog
+*.sdf
+*.db
+*.db-shm
+*.db-wal
+
+# Ignore installer and packaging output
+
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Ignore test output
+
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Ignore backup and temp files
+
+*~
+*.tmp
+*.bak
+*.swp
+*.obj
+
+# Ignore Visual Studio profiler and coverage files
+
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Ignore NuGet packages
+
+*.nupkg
+packages/
+
+# Ignore CMake (if used inside VS)
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CMakeScripts/
+Testing/
+Makefile
+
+# Ignore vcpkg installed libraries (if using vcpkg)
+
+vcpkg_installed/
+
+# Ignore local settings
+
+.vs/
+.vscode/
+
+# Don’t ignore source code and project definition files
+
+!*.h
+!*.hpp
+!*.cpp
+!*.c
+!*.rc
+!*.ico
+!*.cur
+!*.sln
+!*.vcxproj
+!*.vcxproj.filters
+!*.vcxproj.user
